@@ -4,7 +4,6 @@ An end-to-end Python pipeline that reconciles three inconsistent enterprise data
 
 *Capstone project completed during the Data Analytics Internship at Internship Studio.*
 
-![CFO Dashboard](images/dashboard.png)
 
 ---
 
@@ -65,8 +64,6 @@ The required data was spread across three independent systems, each with hidden 
 | Pipeline runtime | ~2.4 seconds for 100,000 rows (requirement: < 2 minutes) |
 
 ### Every record accounted for
-
-![Reconciliation](images/reconciliation.png)
 
 | Step | Rows |
 |---|---|
