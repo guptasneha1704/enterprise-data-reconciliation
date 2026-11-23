@@ -1,0 +1,17 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Raw data files (provided by Internship Studio, not redistributed)
+data/*.db
+data/*.csv
+data/*.txt
+*.db
+server_logs.txt
+daily_exchange_rates.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
